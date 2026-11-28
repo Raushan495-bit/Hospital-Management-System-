@@ -1,0 +1,31 @@
+Hospital Management System - Test Cases
+Program: code.py (Python 3). Each test runs in a fresh session, so patient IDs start from P101.
+TC ID Description Input / Steps Expected Output Actual Output Result
+TC1 Add patient with normal input 1 (Add), Name: Ravi Kumar, Age: 35, Disease:
+Fever, Doctor: Dr. Mehta
+Patient added. ID: P101 | Ravi Kumar | 35 |
+Fever | Dr. Mehta
+Patient added. ID: P101 | Ravi Kumar | 35 |
+Fever | Dr. Mehta
+Pass
+TC2 Boundary / minimum input (age
+0)
+1 (Add), Name: Baby Sen, Age: 0, Disease:
+Jaundice, Doctor: Dr. Rao
+Patient added. ID: P101 | Baby Sen | 0 |
+Jaundice | Dr. Rao
+Patient added. ID: P101 | Baby Sen | 0 |
+Jaundice | Dr. Rao
+Pass
+TC3 Invalid input (non-numeric age) 1 (Add), Name: Amit Das, Age: abc Invalid. Enter a number between 0 and 120.
+Patient not added.
+Invalid. Enter a number between 0 and 120.
+Patient not added.
+Pass
+TC4a Update patient disease
+(different valid scenario)
+Add Ravi Kumar, then 4 (Update), ID: P101, field
+3 (Disease), New: Typhoid
+Patient P101 updated. Disease: Typhoid Patient P101 updated. Disease: Typhoid Pass
+TC4b Delete patient Add Ravi Kumar, then 5 (Delete), ID: P101 Patient P101 deleted. Total patients: 0 Patient P101 deleted. Total patients: 0 Pass
+TC4c View all after deletion Add Ravi Kumar, delete P101, then 2 (View all) No patient records found. No patient records found. Pass
